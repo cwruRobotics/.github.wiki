@@ -34,7 +34,7 @@ Now run the following:
 
 `sudo apt update && sudo apt install curl gnupg lsb-release`
 
-Run `lsb-release -a`. Follow the next section which matches the output `Codename: ...` line. Tell Benjamin which one you found.
+Run `lsb_release -a`. Follow the next section which matches the output `Codename: ...` line. Tell Benjamin which one you found.
 
 ### Codename: jammy
 Run the following:
