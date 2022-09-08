@@ -60,10 +60,14 @@ Now run the following:
 
 `sudo apt install ros-galactic-desktop`
 
-#### Test Manual Installation
-Open a terminal and run
+Add an automatic setup script to your startup file if you don't have it already:
 
-`source /opt/ros/galactic/setup.bash`
+`grep "source /opt/ros/galactic/setup.bash" ~/.bashrc`
+
+If the previous command did not return `source /opt/ros/galactic/setup.bash`, then run `echo 'source /opt/ros/galactic/setup.bash' >> ~/.bashrc`.
+
+### Test the Installation
+Open a terminal and run
 
 `ros2 run demo_nodes_cpp talker`
 
@@ -71,8 +75,6 @@ You should see messages being published.
 
 
 Open a seconds terminal and run
-
-`source /opt/ros/galactic/setup.bash`
 
 `ros2 run demo_nodes_py listener`
 
