@@ -13,6 +13,22 @@ Restart your machine
 
 See the official [installation instructions](https://docs.microsoft.com/en-us/windows/wsl/install) for more info.
 
+## ROS 2 Installer
+Open a new Ubuntu terminal (on Windows: `⊞ Win` + `s` > type `ubuntu` > Ubuntu on Windows)
+
+First, install curl to be able to download our install script
+```
+sudo apt install curl
+```
+Download the install script
+``` 
+curl -o install.sh https://raw.githubusercontent.com/cwruRobotics/.github/main/ROS2-Install-Galactic.sh
+```
+Run the install script
+```
+source install.sh
+```
+
 ## ROS 2
 Open a new Ubuntu terminal (on Windows: `⊞ Win` + `s` > type `ubuntu` > Ubuntu on Windows)
 
