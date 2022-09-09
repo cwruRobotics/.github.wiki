@@ -74,7 +74,7 @@ Open a terminal and run
 You should see messages being published.
 
 
-Open a seconds terminal and run
+Open a second terminal and run
 
 `ros2 run demo_nodes_py listener`
 
