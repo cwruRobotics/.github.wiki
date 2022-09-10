@@ -81,5 +81,7 @@ Open a second terminal and run
 You should see messages being received from the talker.
 
 
-### ROS Tutorials
-Start following these [ROS Galactic tutorials](https://docs.ros.org/en/galactic/Tutorials/Beginner-CLI-Tools/Configuring-ROS2-Environment.html).
+### Next Steps
+Set up your ROS 2 workspace [here](https://github.com/cwruRobotics/rov-23-bootcamp/wiki/Workspace-Setup).
+
+If you're curious, maybe try following these [ROS Galactic tutorials](https://docs.ros.org/en/galactic/Tutorials/Beginner-CLI-Tools/Configuring-ROS2-Environment.html).
