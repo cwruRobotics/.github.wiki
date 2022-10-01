@@ -3,7 +3,7 @@
 The majority of MATE ROV software is written in Python, with a dollop C++ for added flavor. Most of us use [Visual Studio Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/) for editing. VSCode is a general-purpose editor, so go with that if you don't have either.
 
 ### OS
-Our surface computer runs on Ubuntu. If you already use Ubuntu, skip this section. If you're on a Mac, much badness; try installing an [Ubuntu VM](https://siytek.com/ubuntu-mac-virtualbox/). If you're on Windows, do the following to install the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about):
+Our surface computer runs on Ubuntu. If you already use Ubuntu, skip this section. If you're on a Mac, much badness; talk to your friendly neighborhood software lead about setting up an [Ubuntu USB stick](https://ubuntu.com/tutorials/create-a-usb-stick-on-macos) or installing an [Ubuntu VM](https://siytek.com/ubuntu-mac-virtualbox/). If you're on Windows, do the following to install the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about):
 
 Open PowerShell with admin permissions (`⊞ Win` + `s` > type `powershell` > Run as Administrator)
 
